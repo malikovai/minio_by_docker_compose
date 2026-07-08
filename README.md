@@ -11,7 +11,7 @@ The `docker-compose.yml` includes the following core service:
 
 1. Clone the repository into a working directory on the server:
    ```bash
-   git clone https://github.com/malikovai/YOUR_MINIO_REPO_NAME.git .
+   git clone https://github.com/malikovai/minio_by_docker_compose.git .
    ```
 2. Create the environment configuration file .env based on the provided template:
    ```bash
